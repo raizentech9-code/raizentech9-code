@@ -17,7 +17,6 @@
 | **SaleSlip** | Receipt and invoice maker for small traders, with PDF export, offline support and a Paystack checkout | [Open](https://robert-saleslip.raizentech9.workers.dev) |
 | **BobDoe Ventures** | Four-page business website for a mining and civil contractor | [Open](https://robert-bobdoe-ventures.raizentech9.workers.dev) |
 | **WebDemo** | One-page shop site for Kunka Phones & Accessories | [Open](https://robert-webdemo.raizentech9.workers.dev) |
-| **Player** | Single-page local audio player with queue, speed and accent settings | [Open](https://robert-player.raizentech9.workers.dev) |
 | **Portfolio** | My interactive portfolio with a scroll-driven canvas background | [Open](https://robert-portfolio.raizentech9.workers.dev) |
 
 ## What drives me
