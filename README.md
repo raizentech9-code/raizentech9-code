@@ -10,6 +10,18 @@
 
 `HTML` `CSS` `JavaScript` `TypeScript` `React` `Node.js` `Three.js` `Supabase` `Cloudflare` `Paystack` `Git`
 
+## Services
+
+- Full stack websites, web apps, apps and browser extensions
+- WordPress, WooCommerce and Shopify setup and fixes
+- Website care: updates, bug fixes, speed, backups and monthly support
+- Automation and AI chat helpers for small businesses
+- Fixing and finishing half-built AI-generated sites and apps
+- API connections and web scraping
+- Speed and search fixes: faster pages, Google Search Console, sitemaps and basic SEO
+- Website moves and launch: move from Wix or Squarespace, set domain, SSL and email
+- Adult and mature-content sites: age gates, private memberships and secure access
+
 ## Live projects
 
 | Project | What it does | Live |
